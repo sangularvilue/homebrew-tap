@@ -1,8 +1,9 @@
 cask "dashcards" do
-  version "1.0"
-  sha256 "b7e21246dfc09c9af8d4feb67b2dc37c49c70e175f80e27be9db1114cc5c7cfc"
+  version "1.0,9"
+  sha256 "791566dffcb9d0ee4ceb32f1cf3170b2e02fc9af3763aba4170792c5a77fb338"
 
-  url "https://dashcards.grannis.xyz/downloads/DashCards-#{version}.zip"
+  url "https://github.com/sangularvilue/DashCards/releases/download/v#{version.csv.first}-#{version.csv.second}/DashCards-#{version.csv.first}-#{version.csv.second}.zip",
+      verified: "github.com/sangularvilue/DashCards/"
   name "DashCards"
   desc "Phone-free classroom response cards read by a camera"
   homepage "https://dashcards.grannis.xyz/"
