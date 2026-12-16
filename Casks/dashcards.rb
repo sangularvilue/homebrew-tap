@@ -1,6 +1,6 @@
 cask "dashcards" do
-  version "1.0,59"
-  sha256 "98f905b821ed48b57f2c3a37ccff36ec075904221e4ef16bf07eb5c518b283ca"
+  version "1.0,60"
+  sha256 "c88c282af2c2636533a282c33b4645a8486dfb7441ffc8b0dce7f2610c00c7c2"
 
   url "https://github.com/sangularvilue/DashCards/releases/download/v#{version.csv.first}-#{version.csv.second}/DashCards-#{version.csv.first}-#{version.csv.second}.zip"
   name "DashCards"
